@@ -1,0 +1,16 @@
+RELATÓRIO FINAL - CONCESSIONÁRIA
+================================
+Marca: ToyotaModelo: CorollaMotor: Cilindradas: 2,0L, Potência: 177cv, Combustível: Flex | Porta Malas: 470,0 L | Tanque: 50,0 L | IPVA (3%): R$4200,00
+
+Marca: HondaModelo: CivicMotor: Cilindradas: 1,5L, Potência: 173cv, Combustível: Gasolina | Porta Malas: 519,0 L | Tanque: 56,0 L | IPVA (3%): R$4500,00
+
+Marca: ChevroletModelo: Onix PlusMotor: Cilindradas: 1,0L, Potência: 116cv, Combustível: Flex | Porta Malas: 469,0 L | Tanque: 44,0 L | IPVA (3%): R$2700,00
+
+Marca: JeepModelo: CompassMotor: Cilindradas: 1,3L, Potência: 185cv, Combustível: Flex | Passageiros: 5 | Tração: Não | IPVA (4%): R$7200,00
+
+Marca: Land RoverModelo: DiscoveryMotor: Cilindradas: 3,0L, Potência: 300cv, Combustível: Diesel | Passageiros: 7 | Tração: Sim | IPVA (4%): R$24000,00
+
+Marca: PorscheModelo: 911 CarreraMotor: Cilindradas: 3,0L, Potência: 385cv, Combustível: Gasolina | 0 a 100km/h: 4,2s | Aerofólio: Retrátil | IPVA (7%): R$63000,00
+
+Marca: FerrariModelo: F8 TributoMotor: Cilindradas: 3,9L, Potência: 720cv, Combustível: Gasolina | 0 a 100km/h: 2,9s | Aerofólio: Fixo Fibra Carbono | IPVA (7%): R$245000,00
+
